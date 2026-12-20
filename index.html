@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Embedded Tech - Learn embedded systems, Arduino, ESP32, Embedded C and electronics projects.">
+  <title>Embedded Tech | Electronics & Embedded Systems</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="#home"><span>⚡</span> Embedded Tech</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tutorials">Tutorials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">ELECTRONICS • EMBEDDED SYSTEMS • IoT</p>
+        <h1>Build the future with <span>Embedded Tech.</span></h1>
+        <p class="hero-text">Explore practical electronics projects, learn Embedded C, and turn your ideas into working technology.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-outline" href="#tutorials">Start Learning</a>
+        </div>
+        <div class="hero-tags"><span>Arduino</span><span>ESP32</span><span>Embedded C</span><span>IoT</span><span>Microcontrollers</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>Learn. Design. Create.</h2>
+        <p>A learning and project showcase platform for electronics and embedded systems enthusiasts.</p>
+      </div>
+      <div class="about-grid">
+        <article class="info-card"><div class="card-icon">🔧</div><h3>Practical Projects</h3><p>Understand circuits and build useful prototypes using real hardware.</p></article>
+        <article class="info-card"><div class="card-icon">💻</div><h3>Programming</h3><p>Learn Embedded C, Arduino programming and microcontroller basics.</p></article>
+        <article class="info-card"><div class="card-icon">🌐</div><h3>Connected Devices</h3><p>Explore IoT concepts, sensors, communication and automation.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">HANDS-ON LEARNING</p>
+          <h2>Featured Projects</h2>
+          <p>Example projects to explore and develop as part of your engineering journey.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-art art-camera">📷</div><div class="project-body"><span class="tag">ESP32 • IoT</span><h3>ESP32-CAM Security Camera</h3><p>A camera system that can capture images and support motion-based alerts.</p><a href="#contact">View project details →</a></div></article>
+          <article class="project-card"><div class="project-art art-fan">🌡️</div><div class="project-body"><span class="tag">Arduino • Sensors</span><h3>Smart Fan Controller</h3><p>Control fan speed automatically according to the measured temperature.</p><a href="#contact">View project details →</a></div></article>
+          <article class="project-card"><div class="project-art art-solar">☀️</div><div class="project-body"><span class="tag">Solar • Energy</span><h3>Solar Monitoring System</h3><p>Monitor solar panel voltage, current and generated power.</p><a href="#contact">View project details →</a></div></article>
+          <article class="project-card"><div class="project-art art-can">🚗</div><div class="project-body"><span class="tag">Automotive • CAN</span><h3>CAN Bus Vehicle Monitoring</h3><p>Explore communication between electronic control units in vehicles.</p><a href="#contact">View project details →</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="tutorials">
+      <div class="section-heading">
+        <p class="eyebrow">BUILD YOUR SKILLS</p>
+        <h2>Learning Roadmap</h2>
+        <p>Follow these topics in order to build a strong foundation.</p>
+      </div>
+      <div class="roadmap">
+        <div class="roadmap-item"><span>01</span><div><h3>Electronics Fundamentals</h3><p>Voltage, current, resistance, components and circuit basics.</p></div></div>
+        <div class="roadmap-item"><span>02</span><div><h3>C Programming & Embedded C</h3><p>Variables, loops, functions, pointers and microcontroller programming.</p></div></div>
+        <div class="roadmap-item"><span>03</span><div><h3>Microcontrollers</h3><p>Arduino, ESP32, GPIO, timers, interrupts and ADC.</p></div></div>
+        <div class="roadmap-item"><span>04</span><div><h3>Communication Protocols</h3><p>UART, SPI, I2C and CAN bus fundamentals.</p></div></div>
+        <div class="roadmap-item"><span>05</span><div><h3>Build Real Projects</h3><p>Combine hardware and software, test your design and document your work.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-content">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have a project idea?</h2>
+        <p>Use this section to add your email, GitHub profile or project enquiry link.</p>
+        <a class="btn btn-primary" href="mailto:your-email@example.com">Contact Me</a>
+        <p class="small-note">Replace your-email@example.com with your own email address.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home"><span>⚡</span> Embedded Tech</a><p>© <span id="year"></span> Embedded Tech. Built for learning and innovation.</p></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
